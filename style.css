@@ -1,0 +1,24 @@
+
+body {
+    font-family: Arial;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.project-card {
+    padding: 15px;
+    margin: 15px 0;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.project-card a {
+    text-decoration: none;
+    color: blue;
+}
